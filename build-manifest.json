@@ -1,0 +1,113 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [
+    "static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "lowPriorityFiles": [
+    "static/i9M_fe6g7el8tgIj0TqI_/_buildManifest.js",
+    "static/i9M_fe6g7el8tgIj0TqI_/_ssgManifest.js",
+    "static/i9M_fe6g7el8tgIj0TqI_/_clientMiddlewareManifest.js"
+  ],
+  "rootMainFiles": [
+    "static/chunks/1oyrxi90x4jw8.js",
+    "static/chunks/3x-_0g4zqnc97.js",
+    "static/chunks/29im9a_q_u_l3.js",
+    "static/chunks/0r1py9-srqer9.js",
+    "static/chunks/turbopack-2lihmh2pdnr2x.js"
+  ],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {
+    "/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/_not-found/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/_global-error/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/contact/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/solutions/[slug]/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/what-we-offer/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/who-we-are/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/why-partners-trust-us/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/3x-_0g4zqnc97.js",
+        "static/chunks/29im9a_q_u_l3.js",
+        "static/chunks/0r1py9-srqer9.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    }
+  },
+  "chunkLoadingGlobal": "TURBOPACK"
+}

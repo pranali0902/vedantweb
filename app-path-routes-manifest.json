@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/contact/page": "/contact",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/solutions/[slug]/page": "/solutions/[slug]",
+  "/what-we-offer/page": "/what-we-offer",
+  "/who-we-are/page": "/who-we-are",
+  "/why-partners-trust-us/page": "/why-partners-trust-us"
+}
