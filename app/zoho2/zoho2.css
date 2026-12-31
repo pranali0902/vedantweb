@@ -1,0 +1,573 @@
+
+/* =================================
+   INVENTORY PAGE
+================================= */
+
+.inventory-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =================================
+   SAME THREE BOX LOADER
+================================= */
+
+.about-transition {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999999;
+  background: #101027;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.about-box {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 50%;
+  left: 50%;
+  margin: -37.5px 0 0 -37.5px;
+  transform: scale(0);
+  transform-origin: center;
+  animation: aboutBoxExpand 1.5s ease-in-out forwards;
+}
+
+.about-box-blue {
+  background: #312e81;
+  z-index: 1;
+}
+
+.about-box-cyan {
+  background: #35c6d8;
+  animation-delay: 0.15s;
+  z-index: 2;
+}
+
+.about-box-pink {
+  background: #e84aa8;
+  animation-delay: 0.3s;
+  z-index: 3;
+}
+
+@keyframes aboutBoxExpand {
+  0% {
+    transform: scale(0) rotate(0deg);
+  }
+
+  50% {
+    transform: scale(8) rotate(45deg);
+  }
+
+  100% {
+    transform: scale(45) rotate(90deg);
+  }
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.inventory-hero {
+  min-height: 730px;
+  background: #030303;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+}
+
+.inventory-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  animation: inventoryHeroIn 1.2s ease both;
+}
+
+@keyframes inventoryHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.inventory-breadcrumb {
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.inventory-hero h1 {
+  font-size: clamp(50px, 6.5vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  font-weight: 800;
+  color: white;
+}
+
+.inventory-hero h1 span {
+  background: linear-gradient(
+    90deg,
+    #00b9e8,
+    #3979df,
+    #d72d9b
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.inventory-hero h3 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ddd;
+  margin-top: 22px;
+}
+
+.inventory-hero-description {
+  font-size: 15px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.inventory-hero-actions {
+  margin-top: 32px;
+}
+
+.inventory-hero-actions a {
+  display: inline-block;
+  background: #0754c8;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.inventory-hero-actions a:hover {
+  background: #168be8;
+  transform: translateY(-3px);
+}
+
+/* HERO DOTS */
+
+.inventory-hero-dots {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background-image: radial-gradient(
+    circle,
+    #138bdc 1.7px,
+    transparent 2px
+  );
+  background-size: 23px 23px;
+  opacity: .65;
+
+  mask-image: linear-gradient(90deg, transparent, black);
+  -webkit-mask-image: linear-gradient(90deg, transparent, black);
+
+  animation: inventoryDots 6s ease-in-out infinite;
+}
+
+@keyframes inventoryDots {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: .35;
+  }
+
+  50% {
+    transform: translateY(18px);
+    opacity: .85;
+  }
+}
+
+/* =================================
+   SECTION NAVBAR
+================================= */
+
+.inventory-searchbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #fff;
+}
+
+/* =================================
+   OVERVIEW SECTION
+================================= */
+
+.inventory-overview-section {
+  width: 100%;
+  min-height: 550px;
+  padding: 90px 7%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.inventory-overview-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.inventory-overview-text h2 {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #5f09af;
+  margin-bottom: 25px;
+  margin-left: 20px;
+}
+
+.inventory-overview-text p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #444;
+  margin-left: 20px;
+}
+
+.inventory-overview-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inventory-overview-image img {
+  width: 100%;
+  max-width: 550px;
+  height: 360px;
+  object-fit: contain;
+}
+
+/* =================================
+   FEATURES SECTION
+================================= */
+
+.inventory-features-section {
+  width: 100%;
+  padding: 70px 5%;
+  background: #f8f9fc;
+}
+
+/* =================================
+   BENEFITS SECTION
+================================= */
+
+.inventory-benefits-section {
+  padding: 80px 6%;
+  background: #fff;
+}
+
+.inventory-benefits-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.inventory-benefits-heading h2 {
+  font-size: 36px;
+  color: #4a0ee0;
+  margin-bottom: 12px;
+}
+
+.inventory-benefits-heading p {
+  color: #555;
+  font-size: 16px;
+}
+
+.inventory-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.inventory-benefit-card {
+  padding: 30px 22px;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  transition: .3s ease;
+}
+
+.inventory-benefit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.inventory-benefit-card h3 {
+  font-size: 19px;
+  color: #171717;
+  margin-bottom: 15px;
+}
+
+.inventory-benefit-card p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #555;
+  margin: 0;
+}
+
+/* =================================
+   ENQUIRY SECTION
+================================= */
+
+.inventory-enquiry-section {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+.inventory-enquiry-section > * {
+  width: 100%;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+  .inventory-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .inventory-hero {
+    min-height: 600px;
+    padding: 60px 7%;
+  }
+
+  .inventory-hero-dots {
+    width: 100%;
+  }
+
+  .inventory-hero h3 {
+    font-size: 19px;
+  }
+
+  .inventory-overview-section {
+    min-height: auto;
+    padding: 60px 6%;
+  }
+
+  .inventory-overview-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .inventory-overview-text h2 {
+    font-size: 30px;
+  }
+
+  .inventory-overview-image img {
+    height: auto;
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .inventory-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inventory-benefits-heading h2 {
+    font-size: 28px;
+  }
+}
+
+#inventory-overview,
+#inventory-features,
+#inventory-benefits,
+#inventory-enquiry {
+  scroll-margin-top: 100px;
+}
+
+/* =================================
+   INVENTORY BENEFITS SECTION
+================================= */
+
+.inventory-benefits-section {
+  width: 100%;
+  padding: 75px 5%;
+  background: #ffffff;
+}
+
+.inventory-benefits-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.inventory-benefits-heading h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #330aa5;
+  margin-bottom: 12px;
+}
+
+.inventory-benefits-heading p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* GRID - 3 CARDS PER ROW */
+
+.inventory-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 40px;
+  width: 100%;
+  margin-left: 50px;
+}
+
+/* CARD */
+
+.inventory-benefit-card {
+  min-width: 0;
+  min-height: 255px;
+  padding: 28px 27px;
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+}
+
+.inventory-benefit-card:hover {
+  border-color: #d5e8f5;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transform: translateY(-4px);
+}
+
+/* HEADING WITH ICON */
+
+.inventory-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.inventory-card-heading h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* ICON */
+
+.inventory-icon {
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inventory-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.inventory-icon.orange {
+  color: #e97963;
+}
+
+.inventory-icon.coral {
+  color: #e98270;
+}
+
+.inventory-icon.purple {
+  color: #a45cae;
+}
+
+.inventory-icon.blue {
+  color: #3289d2;
+}
+
+/* PARAGRAPH */
+
+.inventory-benefit-card p {
+  font-size: 15.5px;
+  line-height: 1.8;
+  color: #222222;
+  margin: 0 0 12px;
+  width: 100%;
+  text-align: left;
+}
+
+/* LEARN MORE */
+
+.inventory-benefit-card a {
+  display: inline-block;
+  margin-top: auto;
+  color: #28a5d0;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.inventory-benefit-card a:hover {
+  color: #0754c8;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .inventory-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .inventory-benefits-section {
+    padding: 50px 5%;
+  }
+
+  .inventory-benefits-heading h2 {
+    font-size: 28px;
+  }
+
+  .inventory-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .inventory-benefit-card {
+    min-height: auto;
+    padding: 24px 20px;
+  }
+
+  .inventory-card-heading h3 {
+    font-size: 19px;
+  }
+}

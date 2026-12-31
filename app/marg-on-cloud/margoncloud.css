@@ -1,0 +1,505 @@
+
+/* =====================================
+   MAIN PAGE
+===================================== */
+
+.marg-cloud-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+/* =====================================
+   PAGE OPENING ANIMATION
+===================================== */
+
+.marg-transition {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 999999;
+  background: #101027;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.marg-box {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 50%;
+  left: 50%;
+  margin: -37.5px 0 0 -37.5px;
+  transform: scale(0);
+  transform-origin: center;
+  animation: margBoxExpand 1.5s ease-in-out forwards;
+}
+
+.marg-box-blue {
+  background: #312e81;
+  z-index: 1;
+}
+
+.marg-box-cyan {
+  background: #35c6d8;
+  animation-delay: 0.15s;
+  z-index: 2;
+}
+
+.marg-box-pink {
+  background: #e84aa8;
+  animation-delay: 0.3s;
+  z-index: 3;
+}
+
+@keyframes margBoxExpand {
+  0% {
+    transform: scale(0) rotate(0deg);
+  }
+
+  50% {
+    transform: scale(8) rotate(45deg);
+  }
+
+  100% {
+    transform: scale(45) rotate(90deg);
+  }
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.marg-hero {
+  width: 100%;
+  min-height: 700px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: #101027;
+  color: #fff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.marg-hero-content {
+  width: 55%;
+  position: relative;
+  z-index: 2;
+}
+
+.marg-hero-tag {
+  display: inline-block;
+  color: #35c6d8;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.marg-hero-content h1 {
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.marg-hero-content h1 span {
+  color: #35c6d8;
+}
+
+.marg-hero-subtitle {
+  font-size: 23px;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.marg-hero-description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #c4c4d5;
+  max-width: 550px;
+}
+
+.marg-hero-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #35c6d8;
+  color: #101027;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.marg-hero-btn:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+.marg-hero-image {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.marg-hero-image img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* =====================================
+   SECTION NAVBAR
+===================================== */
+
+.marg-section-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #fff;
+}
+
+#marg-hero,
+#marg-overview,
+#marg-images {
+  scroll-margin-top: 100px;
+}
+
+
+/* =====================================
+   OVERVIEW / HEADING SECTION
+===================================== */
+
+.marg-overview-section {
+  width: 100%;
+  min-height: 430px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #FBF7FF;
+  box-sizing: border-box;
+}
+
+.marg-overview-section .server-headingp {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.marg-small-heading {
+  color: #467CE3;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.marg-overview-section h2 {
+  color: #083C76;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.marg-overview-section h2 span {
+  color: #C026A8;
+}
+
+.marg-overview-section h3 {
+  color: #252943;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.marg-overview-text {
+  color: #62647A;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.marg-overview-section .marg-anywhere-heading {
+  font-size: 30px;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+.marg-anywhere-heading span {
+  color: #C026A8;
+}
+
+
+/* =====================================
+   SEPARATE IMAGE SECTION
+===================================== */
+
+.marg-images-section {
+  width: 100%;
+  padding: 90px 8%;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.marg-images-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.marg-images-heading p {
+  color: #467CE3;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.marg-images-heading h2 {
+  color: #083C76;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.marg-images-heading h2 span {
+  color: #C026A8;
+}
+
+.marg-images-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.marg-images-container .backup-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.marg-images-container .backup-image img {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+  .marg-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 70px 6%;
+  }
+
+  .marg-hero-content,
+  .marg-hero-image {
+    width: 100%;
+  }
+
+  .marg-hero-content h1 {
+    font-size: 38px;
+  }
+
+  .marg-hero-subtitle {
+    font-size: 19px;
+  }
+
+  .marg-hero-image img {
+    max-width: 320px;
+  }
+
+  .marg-overview-section {
+    padding: 70px 6%;
+    min-height: auto;
+  }
+
+  .marg-overview-section h2 {
+    font-size: 30px;
+  }
+
+  .marg-overview-section h3 {
+    font-size: 19px;
+  }
+
+  .marg-overview-section .marg-anywhere-heading {
+    font-size: 23px;
+  }
+
+  .marg-images-section {
+    padding: 70px 6%;
+  }
+
+  .marg-images-heading h2 {
+    font-size: 27px;
+  }
+
+  #marg-hero,
+  #marg-overview,
+  #marg-images {
+    scroll-margin-top: 80px;
+  }
+}
+
+/*new dots*/
+/* HERO */
+
+.tss-hero {
+  min-height: 730px;
+  background: #030303;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+}
+
+.tss-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  animation: tssHeroIn 1.2s ease both;
+}
+
+@keyframes tssHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tss-breadcrumb {
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.tss-hero h1 {
+  font-size: clamp(50px, 6.5vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  font-weight: 800;
+  color: white;
+}
+
+.tss-hero h1 span {
+  background: linear-gradient(
+    90deg,
+    #00b9e8,
+    #3979df,
+    #d72d9b
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tss-hero h3 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ddd;
+  margin-top: 22px;
+}
+
+.tss-hero-description {
+  font-size: 15px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.tss-hero-actions {
+  margin-top: 32px;
+}
+
+.tss-hero-actions a,
+.tss-contact-button {
+  display: inline-block;
+  background: #0754c8;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.tss-hero-actions a:hover,
+.tss-contact-button:hover {
+  background: #168be8;
+  transform: translateY(-3px);
+}
+
+/* DOT BACKGROUND */
+
+.tss-hero-dots {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background-image: radial-gradient(
+    circle,
+    #138bdc 1.7px,
+    transparent 2px
+  );
+  background-size: 23px 23px;
+  opacity: .65;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  animation: tssDots 6s ease-in-out infinite;
+}
+
+@keyframes tssDots {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: .35;
+  }
+  50% {
+    transform: translateY(18px);
+    opacity: .85;
+  }
+}
+

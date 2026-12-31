@@ -1,0 +1,346 @@
+
+/* =====================================
+   SAP OPENING LOADER
+===================================== */
+
+.cloud-transition {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 999999;
+  background: #101027;
+  overflow: hidden;
+}
+
+.cloud-box {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 50%;
+  left: 50%;
+  margin: -37.5px 0 0 -37.5px;
+  transform: scale(0);
+  transform-origin: center;
+  animation: cloudBoxExpand 1.5s ease-in-out forwards;
+}
+
+.cloud-box-blue {
+  background: #312e81;
+  z-index: 1;
+}
+
+.cloud-box-cyan {
+  background: #35c6d8;
+  animation-delay: 0.15s;
+  z-index: 2;
+}
+
+.cloud-box-pink {
+  background: #e84aa8;
+  animation-delay: 0.3s;
+  z-index: 3;
+}
+
+@keyframes cloudBoxExpand {
+  0% {
+    transform: scale(0) rotate(0deg);
+  }
+
+  50% {
+    transform: scale(8) rotate(45deg);
+  }
+
+  100% {
+    transform: scale(45) rotate(90deg);
+  }
+}
+
+
+/* =====================================
+   SAP HERO SECTION
+===================================== */
+
+.tss-hero {
+  position: relative;
+  width: 100%;
+  min-height: 730px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #101027;
+  color: #ffffff;
+  padding: 100px 8%;
+}
+
+
+
+/* =====================================
+   SAP INTRODUCTION SECTION
+===================================== */
+
+.product-features2 {
+  width: 100%;
+  padding: 90px 7%;
+  background: #ffffff;
+}
+
+.container1 {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.server-headingp {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 45px;
+}
+
+.server-headingp h2 {
+  color: #101027;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.server-headingp p {
+  color: #666777;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.server-headingp p:first-of-type {
+  color: #312e81;
+  font-weight: 700;
+}
+
+
+/* SAP IMAGES */
+
+.sap-images {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 25px;
+}
+
+.sap-images img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.sap-images img:hover {
+  transform: translateY(-6px);
+}
+
+.sapfirst-img,
+.sap-img {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .tss-hero {
+    min-height: 600px;
+    padding: 80px 6%;
+  }
+
+  .product-features2 {
+    padding: 60px 5%;
+  }
+
+  .server-headingp h2 {
+    font-size: 28px;
+  }
+
+  .server-headingp p {
+    font-size: 15px;
+  }
+
+  .sap-images {
+    grid-template-columns: 1fr;
+  }
+
+  .sap-images img {
+    height: 240px;
+  }
+}
+/*new dots*/
+/* HERO */
+
+.tss-hero {
+  min-height: 730px;
+  background: #030303;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+}
+
+.tss-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  animation: tssHeroIn 1.2s ease both;
+}
+
+@keyframes tssHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tss-breadcrumb {
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.tss-hero h1 {
+  font-size: clamp(50px, 6.5vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  font-weight: 800;
+  color: white;
+}
+
+.tss-hero h1 span {
+  background: linear-gradient(
+    90deg,
+    #00b9e8,
+    #3979df,
+    #d72d9b
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tss-hero h3 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ddd;
+  margin-top: 22px;
+}
+
+.tss-hero-description {
+  font-size: 15px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.tss-hero-actions {
+  margin-top: 32px;
+}
+
+.tss-hero-actions a,
+.tss-contact-button {
+  display: inline-block;
+  background: #0754c8;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.tss-hero-actions a:hover,
+.tss-contact-button:hover {
+  background: #168be8;
+  transform: translateY(-3px);
+}
+
+/* DOT BACKGROUND */
+
+.tss-hero-dots {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background-image: radial-gradient(
+    circle,
+    #138bdc 1.7px,
+    transparent 2px
+  );
+  background-size: 23px 23px;
+  opacity: .65;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  animation: tssDots 6s ease-in-out infinite;
+}
+
+@keyframes tssDots {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: .35;
+  }
+  50% {
+    transform: translateY(18px);
+    opacity: .85;
+  }
+}
+/* SAP IMAGES - VERTICAL */
+
+.sap-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.sapfirst-img,
+.sap-img {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.sap-images img {
+  display: block;
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.sap-images img:hover {
+  transform: translateY(-5px);
+}

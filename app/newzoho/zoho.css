@@ -1,0 +1,1012 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.tss-page {
+  width: 100%;
+  background: #fff;
+  color: #172033;
+  overflow: clip;
+}
+
+/* LOADER */
+
+.tss-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: #030303;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  animation: tssLoaderOut .5s ease 1.1s forwards;
+}
+
+.tss-loader-logo {
+  font-size: 85px;
+  font-weight: 900;
+  letter-spacing: -10px;
+  animation: tssLogoIn .10s ease;
+}
+
+.tss-loader-logo span:first-child {
+  color: #00b9e8;
+}
+
+.tss-loader-logo span:last-child {
+  color: #d72d9b;
+}
+
+.tss-loader p {
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-top: 12px;
+}
+
+.tss-loader-track {
+  width: 100px;
+  height: 3px;
+  background: #333;
+  margin-top: 25px;
+  overflow: hidden;
+}
+
+.tss-loader-track div {
+  height: 100%;
+  width: 40%;
+  background: #00b9e8;
+  animation: tssLoad 1s linear infinite;
+}
+
+@keyframes tssLogoIn {
+  from {
+    opacity: 0;
+    transform: scale(.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tssLoad {
+  from { transform: translateX(-120%); }
+  to { transform: translateX(260%); }
+}
+
+@keyframes tssLoaderOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* HERO */
+
+.tss-hero {
+  min-height: 730px;
+  background: #030303;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+}
+
+.tss-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  animation: tssHeroIn 1.2s ease both;
+}
+
+@keyframes tssHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tss-breadcrumb {
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.tss-hero h1 {
+  font-size: clamp(50px, 6.5vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  font-weight: 800;
+  color: white;
+}
+
+.tss-hero h1 span {
+  background: linear-gradient(
+    90deg,
+    #00b9e8,
+    #3979df,
+    #d72d9b
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tss-hero h3 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ddd;
+  margin-top: 22px;
+}
+
+.tss-hero-description {
+  font-size: 15px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.tss-hero-actions {
+  margin-top: 32px;
+}
+
+.tss-hero-actions a,
+.tss-contact-button {
+  display: inline-block;
+  background: #0754c8;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.tss-hero-actions a:hover,
+.tss-contact-button:hover {
+  background: #168be8;
+  transform: translateY(-3px);
+}
+
+/* DOT BACKGROUND */
+
+.tss-hero-dots {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background-image: radial-gradient(
+    circle,
+    #138bdc 1.7px,
+    transparent 2px
+  );
+  background-size: 23px 23px;
+  opacity: .65;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  animation: tssDots 6s ease-in-out infinite;
+}
+
+@keyframes tssDots {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: .35;
+  }
+  50% {
+    transform: translateY(18px);
+    opacity: .85;
+  }
+}
+
+/* CONTENT COMMON */
+
+.tss-content-section,
+.tss-benefits-section {
+  width: 100%;
+  padding: 85px 8%;
+  scroll-margin-top: 65px;
+}
+
+.tss-content-section {
+  background: #fff;
+}
+
+.tss-benefits-section {
+  background: #f7f8fa;
+}
+
+.tss-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tss-small-heading {
+  color: #159bd0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.tss-container h2 {
+  font-size: clamp(35px, 4vw, 52px);
+  line-height: 1.2;
+  color: #172033;
+  font-weight: 750;
+  margin-bottom: 25px;
+}
+
+.tss-container h2 span {
+  background: linear-gradient(
+    90deg,
+    #16a7d9,
+    #cf3194
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tss-intro-text {
+  max-width: 1050px;
+  color: #50545e;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* BENEFITS */
+
+.tss-section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tss-section-heading > p:last-child {
+  color: #777;
+  line-height: 1.7;
+}
+
+.tss-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.tss-benefit-card {
+  padding: 35px 28px;
+  background: #fff;
+  border: 1px solid #ededed;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.tss-benefit-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 35px rgba(0,0,0,.08);
+}
+
+.tss-benefit-number {
+  color: #129bcf;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.tss-benefit-card h3 {
+  font-size: 22px;
+  color: #172033;
+  margin: 22px 0 15px;
+}
+
+.tss-benefit-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.8;
+}
+
+/* PRICING */
+
+.tss-pricing-section {
+  background: #fff;
+}
+
+.tss-pricing-section .tss-container {
+  max-width: 1050px;
+}
+
+/* TSS FEATURES */
+
+.tss-tss-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 35px 0;
+}
+
+.tss-tss-features > div {
+  background: #fff;
+  border: 1px solid #e9e9e9;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.tss-tss-features h3 {
+  color: #172033;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.tss-tss-features p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* SCROLL ANIMATION */
+
+.tss-reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.tss-reveal.tss-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* FOOTER */
+
+.tss-footer {
+  background: #030303;
+  color: white;
+  text-align: center;
+  padding: 65px 20px 25px;
+}
+
+.tss-footer h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.tss-footer a {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 30px;
+  background: #0754c8;
+  color: white;
+  text-decoration: none;
+}
+
+.tss-footer p {
+  margin-top: 45px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .tss-hero {
+    min-height: 480px;
+    padding: 45px 25px;
+  }
+
+  .tss-hero h1 {
+    font-size: 49px;
+  }
+
+  .tss-hero h3 {
+    font-size: 18px;
+  }
+
+  .tss-hero-dots {
+    width: 100%;
+  }
+
+  .tss-content-section,
+  .tss-benefits-section {
+    padding: 55px 25px;
+  }
+
+  .tss-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tss-tss-features {
+    grid-template-columns: 1fr;
+  }
+
+  .tss-container h2 {
+    font-size: 35px;
+  }
+
+  .tss-intro-text {
+    font-size: 14px;
+  }
+
+  .tss-footer h2 {
+    font-size: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tss-loader,
+  .tss-loader-logo,
+  .tss-loader-track div,
+  .tss-hero-content,
+  .tss-hero-dots {
+    animation: none;
+  }
+
+  .tss-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+/* ENQUIRY SECTION */
+
+.tss-enquiry-section {
+  width: 100%;
+  min-height: 500px;
+  background: #ffffff;
+  padding: 60px 0;
+  scroll-margin-top: 65px;
+}
+
+.key-benefits-section {
+  background: #fffdeb;
+  padding: 60px 8%;
+}
+
+.key-benefits-section h2 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 45px;
+  color: #222;
+}
+
+.benefits-container {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.benefit-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.benefit-title {
+  width: 100%;
+  padding: 18px 20px;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.benefit-title.active {
+  color: #08749a;
+}
+
+.benefit-icon {
+  font-size: 25px;
+}
+
+.benefit-description {
+  padding: 5px 20px 25px;
+  font-size: 15px;
+  line-height: 1.8;
+  animation: benefitOpen 0.3s ease;
+}
+
+.benefit-description ul {
+  padding-left: 25px;
+  list-style: "✓  ";
+}
+
+.benefits-right img {
+  width: 100%;
+  max-width: 430px;
+  object-fit: contain;
+}
+
+@keyframes benefitOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* KEY BENEFITS ACCORDION */
+
+.tss-accordion {
+  max-width: 1000px;
+  margin: 50px auto 0;
+}
+
+.tss-accordion-item {
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.tss-accordion-title {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 24px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  text-align: left;
+}
+
+.tss-accordion-title-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.tss-accordion-title h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #252525;
+  transition: color 0.3s ease;
+}
+
+.tss-benefit-number {
+  font-size: 16px;
+  color: #a28a46;
+  font-weight: 600;
+}
+
+.tss-accordion-icon {
+  font-size: 30px;
+  font-weight: 400;
+  color: #252525;
+  transition: transform 0.3s ease;
+}
+
+.tss-accordion-item.active
+.tss-accordion-title h3 {
+  color: #08749a;
+}
+
+.tss-accordion-content {
+  padding: 0 65px 25px;
+  animation: accordionOpen 0.3s ease;
+}
+
+.tss-accordion-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin: 0;
+}
+
+@keyframes accordionOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .tss-accordion-title {
+    padding: 20px 5px;
+  }
+
+  .tss-accordion-title-left {
+    gap: 12px;
+  }
+
+  .tss-accordion-title h3 {
+    font-size: 16px;
+  }
+
+  .tss-accordion-content {
+    padding: 0 35px 20px;
+  }
+
+  .tss-accordion-content p {
+    font-size: 14px;
+  }
+}
+
+/* TSS PRICING SECTION */
+
+.tss-pricing-section {
+  background: #fffdeb;
+  padding: 55px 7%;
+  min-height: 550px;
+}
+
+.tss-pricing-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.tss-pricing-container > h2 {
+  text-align: center;
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* DURATION */
+
+.tss-duration-selector {
+  display: flex;
+  max-width: 465px;
+  margin: 0 auto 48px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.tss-duration-selector button {
+  width: 50%;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #555;
+  cursor: pointer;
+}
+
+.tss-duration-selector button.selected {
+  background: #0875a5;
+  color: white;
+}
+
+/* PRICING CARDS */
+
+.tss-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tss-price-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  padding: 16px;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.tss-price-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.tss-price-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.tss-price-card-header h3 {
+  color: #08749a;
+  font-size: 20px;
+  margin: 0;
+}
+
+.tss-price-card-header span {
+  color: #666;
+  font-size: 12px;
+}
+
+.tss-price-card > h2 {
+  font-size: 30px;
+  margin: 22px 0 15px;
+  color: #222;
+}
+
+/* AUTO RENEW */
+
+.tss-renew-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #08749a;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.tss-renew-checkbox input {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+}
+
+/* BUTTON */
+
+.tss-cart-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #ffb51b;
+  color: #222;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tss-cart-button:hover {
+  background: #efa400;
+}
+
+.tss-cart-button.silver-button {
+  background: #0875a5;
+  color: white;
+}
+
+.tss-cart-button.silver-button:hover {
+  background: #056187;
+}
+
+/* CART SUMMARY */
+
+.tss-cart-summary {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 25px;
+}
+
+.tss-cart-summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tss-cart-summary-header button {
+  border: none;
+  background: transparent;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* WHAT YOU GET */
+
+.tss-what-you-get {
+  margin-top: 25px;
+}
+
+.tss-what-you-get h3 {
+  font-size: 19px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.tss-benefits-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 35px;
+}
+
+.tss-benefits-list p {
+  font-size: 15px;
+  color: #444;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .tss-pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tss-benefits-list {
+    grid-template-columns: 1fr;
+  }
+
+  .tss-pricing-container > h2 {
+    font-size: 30px;
+  }
+
+  .tss-price-card-header {
+    flex-wrap: wrap;
+  }
+}
+.tss-loader-logo span {
+  display: block;
+  perspective: 500px;
+  animation: letterPop 2s ease-in-out infinite;
+}
+
+.tss-loader-logo span:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+@keyframes letterPop {
+  0% {
+    transform: translateZ(-100px) scale(0.5);
+    opacity: 0;
+  }
+
+  40% {
+    transform: translateZ(80px) scale(1.3);
+    opacity: 1;
+  }
+
+  70% {
+    transform: translateZ(0) scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateZ(-100px) scale(0.5);
+    opacity: 0;
+  }
+}
+.tss-loader-logo span {
+  display: block;
+  animation: letterPop 1s ease-in-out infinite;
+}
+
+.tss-loader-logo span:nth-child(2) {
+  animation-delay: 2s;
+}
+
+@keyframes letterPop {
+  0% {
+    transform: translateZ(-100px) scale(0.5);
+    opacity: 0;
+  }
+
+  40% {
+    transform: translateZ(80px) scale(1.4);
+    opacity: 1;
+  }
+
+  70% {
+    transform: translateZ(0) scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateZ(-100px) scale(0.5);
+    opacity: 0;
+  }
+}
+/* Full Screen Box Transition */
+
+.tss-transition {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 99999;
+  overflow: hidden;
+  pointer-events: none;
+  animation: tssFadeOut 0.3s ease 1.45s forwards;
+}
+
+/* Common Box */
+
+.tss-box {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 50%;
+  left: 50%;
+  margin-left: -37.5px;
+  margin-top: -37.5px;
+  transform: scale(0) rotate(0deg);
+  transform-origin: center;
+  animation: tssBoxExpand 1.2s
+    cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+/* Blue Box */
+
+.tss-box-blue {
+  background: #312e81;
+  animation-delay: 0s;
+  z-index: 1;
+}
+
+/* Cyan Box */
+
+.tss-box-cyan {
+  background: #35c6d8;
+  animation-delay: 0.12s;
+  z-index: 2;
+}
+
+/* Pink Box */
+
+.tss-box-pink {
+  background: #e84aa8;
+  animation-delay: 0.24s;
+  z-index: 3;
+}
+
+/* Box Expand Animation */
+
+@keyframes tssBoxExpand {
+  0% {
+    transform: scale(0) rotate(0deg);
+    border-radius: 15px;
+  }
+
+  40% {
+    transform: scale(5) rotate(45deg);
+    border-radius: 5px;
+  }
+
+  100% {
+    transform: scale(45) rotate(90deg);
+    border-radius: 0;
+  }
+}
+
+/* Screen Reveal */
+
+@keyframes tssFadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

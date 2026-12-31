@@ -1,0 +1,404 @@
+
+/* =================================
+   ZOHO PARTNER PAGE
+================================= */
+
+.zoho-partner-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =================================
+   THREE BOX LOADER
+================================= */
+
+.about-transition {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999999;
+  background: #101027;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.about-box {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 50%;
+  left: 50%;
+  margin: -37.5px 0 0 -37.5px;
+  transform: scale(0);
+  transform-origin: center;
+  animation: aboutBoxExpand 1.5s ease-in-out forwards;
+}
+
+.about-box-blue {
+  background: #312e81;
+  z-index: 1;
+}
+
+.about-box-cyan {
+  background: #35c6d8;
+  animation-delay: 0.15s;
+  z-index: 2;
+}
+
+.about-box-pink {
+  background: #e84aa8;
+  animation-delay: 0.3s;
+  z-index: 3;
+}
+
+@keyframes aboutBoxExpand {
+  0% {
+    transform: scale(0) rotate(0deg);
+  }
+
+  50% {
+    transform: scale(8) rotate(45deg);
+  }
+
+  100% {
+    transform: scale(45) rotate(90deg);
+  }
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.tss-hero {
+  min-height: 730px;
+  background: #030303;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+}
+
+.tss-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  animation: tssHeroIn 1.2s ease both;
+}
+
+@keyframes tssHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tss-breadcrumb {
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.tss-hero h1 {
+  font-size: clamp(50px, 6.5vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  font-weight: 800;
+  color: white;
+}
+
+.tss-hero h1 span {
+  background: linear-gradient(
+    90deg,
+    #00b9e8,
+    #3979df,
+    #d72d9b
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tss-hero h3 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ddd;
+  margin-top: 22px;
+}
+
+.tss-hero-description {
+  font-size: 15px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.tss-hero-actions {
+  margin-top: 32px;
+}
+
+.tss-hero-actions a,
+.tss-contact-button {
+  display: inline-block;
+  background: #0754c8;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.tss-hero-actions a:hover,
+.tss-contact-button:hover {
+  background: #168be8;
+  transform: translateY(-3px);
+}
+
+/* DOT BACKGROUND */
+
+.tss-hero-dots {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background-image: radial-gradient(
+    circle,
+    #138bdc 1.7px,
+    transparent 2px
+  );
+  background-size: 23px 23px;
+  opacity: .65;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black
+  );
+
+  animation: tssDots 6s ease-in-out infinite;
+}
+
+@keyframes tssDots {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: .35;
+  }
+
+  50% {
+    transform: translateY(18px);
+    opacity: .85;
+  }
+}
+
+/* =================================
+   ZOHO INFORMATION SECTION
+================================= */
+
+.zoho-info-section {
+  width: 100%;
+  min-height: 600px;
+  padding: 90px 7%;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 60px;
+  background: #ffffff;
+}
+
+.zoho-info-content {
+  width: 100%;
+}
+
+.zoho-info-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #171717;
+  margin-bottom: 25px;
+}
+
+.zoho-info-content p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.zoho-info-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.zoho-info-image img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .tss-hero {
+    min-height: 600px;
+    padding: 60px 7%;
+  }
+
+  .tss-hero-dots {
+    width: 100%;
+  }
+
+  .tss-hero h3 {
+    font-size: 19px;
+  }
+
+  .zoho-info-section {
+    grid-template-columns: 1fr;
+    padding: 55px 6%;
+    gap: 35px;
+  }
+
+  .zoho-info-content h2 {
+    font-size: 28px;
+  }
+}
+
+/* ZOHO INFORMATION SECTION */
+
+.zoho-info-section {
+  width: 100%;
+  min-height: auto;
+  padding: 80px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 35px;
+  background: #ffffff;
+}
+
+.zoho-info-content {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.zoho-info-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #171717;
+  margin-bottom: 25px;
+}
+
+.zoho-info-content p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+/* IMAGE BELOW PARAGRAPHS */
+
+.zoho-info-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.zoho-info-image img {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.zoho-info-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto 0;
+}
+
+.zoho-info-image img {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.zoho-info-section {
+  width: 100%;
+  padding: 80px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  text-align: center;
+}
+
+.zoho-info-content {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.zoho-info-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #171717;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.zoho-info-content p {
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #444;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+.zoho-info-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto 0;
+}
+
+.zoho-info-image img {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
