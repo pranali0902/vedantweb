@@ -1,16 +1,21 @@
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-   output: "export",
-   images: {
+  output: "export",
+
+  basePath: "/vedantweb",
+
+  trailingSlash: true,
+
+  images: {
     unoptimized: true,
   },
+
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+
   turbopack: {
     rules: {
       "*.css": {
